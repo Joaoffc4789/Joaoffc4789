@@ -1,4 +1,3 @@
-## Hi there 👋
 <!-- BANNER ANIMADO NO TOPO -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4338ca,100:0f172a&height=200&section=header&text=Jo%C3%A3o%20%7C%20Dev%20%26%20Game%20Creator&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Construindo%20mundos%202D%2C%20APIs%20e%20sistemas%20escal%C3%A1veis&descAlignY=58&descSize=16&animation=fadeIn" />
@@ -35,4 +34,5 @@ Classe: Desenvolvedor Full Stack & Game Dev 2D
 Nível: Graduando em Análise e Desenvolvimento de Sistemas (ADS)
 Guilda Atual: Equipe Mark of Balance (6 Devs)
 Base: Olinda, Pernambuco - Brasil
+Missão Principal: Desenvolver um MMORPG 2D em Pixel Art e dominar Arquitetura de Software
 Missão Principal: Desenvolver um MMORPG 2D em Pixel Art e dominar Arquitetura de Software
